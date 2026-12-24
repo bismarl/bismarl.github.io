@@ -77,7 +77,7 @@ const degrees = [
       </section>
 
       <section class="section mt-12">
-        <h2 class="section-title">Intérêts de recherche</h2>
+        <h2 class="section-title">Recherche</h2>
         <div class="section-body">
           <p class="leading-loose">
             Sa passion pour la recherche prend racine dans son désir de comprendre et de préserver les écosystèmes forestiers. Au fil de ses études et de ses travaux, il a été captivé par la complexité des interactions entre les arbres, leur environnement et les facteurs génétiques qui façonnent leur croissance et leur adaptation. Ses principaux domaines d'intérêt sont la <span class="pill">génétique forestière</span>, la <span class="pill">génomique forestière</span>, la <span class="pill">physiologie des arbres</span>, la <span class="pill">science du bois</span> et la <span class="pill">sylviculture</span>, au service d'une meilleure compréhension de l'adaptation des forêts aux changements climatiques.

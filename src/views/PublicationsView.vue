@@ -79,7 +79,7 @@ const articles = [
 
     <div class="py-10 md:py-10 px-8">
       <section class="section">
-        <h1 class="section-title">Articles de Journaux</h1>
+        <h1 class="section-title">Articles</h1>
         <div class="section-body">
           <template v-for="group in articles" :key="group.year">
             <div class="pill mt-6 first:mt-0">{{ group.year }}</div>
@@ -97,7 +97,7 @@ const articles = [
       </section>
 
       <section class="section mt-12">
-        <h1 class="section-title">Communications et colloques</h1>
+        <h1 class="section-title">Communications</h1>
         <div class="section-body">
           <div class="pill mt-6 first:mt-0">2026</div>
           <div class="mt-4">
