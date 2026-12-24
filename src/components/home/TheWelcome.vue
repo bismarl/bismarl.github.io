@@ -44,7 +44,7 @@ const degrees = [
 
     <div class="py-10 px-8">
       <section class="section">
-        <h2 class="section-title">À propos</h2>
+        <h2 class="section-title">Biographie</h2>
         <div class="section-body space-y-4">
           <p>
             <span class="font-bold">André Soro, PhD</span> est chercheur postdoctoral au 
