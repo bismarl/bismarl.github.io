@@ -1,22 +1,22 @@
 <script setup>
 const degrees = [
   {
-    years: "2017-2021",
+    year: "2021",
     title: "Doctorat en sciences forestières",
     school: "Université Laval, Québec, Canada",
   },
   {
-    years: "2015-2016",
+    year: "2016",
     title: "Master en gestion des sols et services écosystémiques",
     school: "AgroParisTech – Université Paris-Saclay, France",
   },
   {
-    years: "2013-2015",
+    year: "2015",
     title: "Master en écologie, biodiversité et évolution",
     school: "Sorbonne Université, Paris, France",
   },
   {
-    years: "2010-2013",
+    year: "2013",
     title: "Licence en biologie et écologie générale",
     school: "Université d'El-Tarf, Algérie",
   },
@@ -67,7 +67,7 @@ const degrees = [
         <h2 class="section-title">Formation</h2>
         <ul class="section-body space-y-4">
           <li v-for="degree in degrees" :key="degree.title" class="sm:flex sm:gap-6">
-            <p class="shrink-0 sm:w-24 text-stone-600">{{ degree.years }}</p>
+            <p class="shrink-0 sm:w-12 text-stone-600">{{ degree.year }}</p>
             <div>
               <p class="font-semibold">{{ degree.title }}</p>
               <p>{{ degree.school }}</p>
