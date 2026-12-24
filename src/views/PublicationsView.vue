@@ -5,14 +5,14 @@ const articles = [
     items: [
       {
         title: "Minimum marker densities for accurate genomic predictions and heritability estimates in three major North American and European spruce species",
-        authors: "A Soro, P Lenz, J Beaulieu, J-P Laverdière, S Nadeau, F Gagnon, F Ogut, H Wu, M Perron, J Bousquet",
-        source: "Heredity, 2026, 135 : 342-357",
+        authors: "A Soro, P Lenz, J Beaulieu, JP Laverdière, S Nadeau, F Gagnon, F Ogut, H Wu, M Perron, J Bousquet.",
+        source: "Heredity, 2026, 1-16.",
         doi: "10.1038/s41437-026-00836-7",
       },
       {
         title: "Vulnerability of soil organic carbon in Amazonian Podsols to changes in environmental conditions",
-        authors: "N Nunan, C Chenu, V Pouteau, A Soro, K Potard, CR Montes, P Merdy, AJ Melfi, Y Lucas",
-        source: "Biogeosciences, 2026, 23(3) : 1279-1289",
+        authors: "N Nunan, C Chenu, V Pouteau, A Soro, K Potard, CR Montes, P Merdy, AJ Melfi, Y Lucas.",
+        source: "Biogeosciences, 2026, 23(3) : 1279-1289.",
         doi: "10.5194/bg-23-1279-2026",
       },
     ],
@@ -23,13 +23,13 @@ const articles = [
       {
         title: "A comprehensive framework to evaluate the financial impacts of genetic improvement on wood products from planted forests",
         authors: "C Chagnon, G Moreau, A Soro, C Bombardier-Cauffopé, et al.",
-        source: "Canadian Journal of Forest Research, 2025, 55 : 1-15",
+        source: "Canadian Journal of Forest Research, 2025, 55 : 1-15.",
         doi: "10.1139/cjfr-2024-0057",
       },
       {
-        title: "Development and validation of an exome-wide SNP genotyping array for genomic prediction, GWAS and assessment of introgressive hybridization between black and red spruces, and transferability",
-        authors: "S Gérardi, F Gagnon, N Pavy, J Laroche, S Nadeau, B Boyle, A Soro, et al.",
-        source: "Prépublication, bioRxiv, 2025",
+        title: "Development and validation of an exome-wide SNP genotyping array for genomic prediction, GWAS and assessment of introgressive hybridization between black and red spruces",
+        authors: "S Gérardi, F Gagnon, N Pavy, J Laroche, S Nadeau, B Boyle, A Soro, S Millican, I Thompson, A Thomson, M Perron, S Bockstette, J Beaulieu, P Lenz, J Bousquet.",
+        source: "Préprint, bioRxiv, 2025, 2025.11.14.688480.",
         doi: "10.1101/2025.11.14.688480",
       },
     ],
@@ -38,21 +38,21 @@ const articles = [
     year: 2023,
     items: [
       {
-        title: "The phenotypic and genetic effects of drought-induced stress on wood specific conductivity and anatomical properties in white spruce seedlings, and relationships with growth and wood density",
-        authors: "A Soro, P Lenz, J-R Roussel, S Nadeau, D Pothier, J Bousquet, A Achim",
-        source: "Frontiers in Plant Science, 2023, 14 : 1297314",
+        title: "The phenotypic and genetic effects of drought-induced stress on specific conductivity and wood anatomical properties in white spruce seedlings, and relationships with growth and wood density",
+        authors: "A Soro, P Lenz, JR Roussel, S Nadeau, D Pothier, J Bousquet, A Achim.",
+        source: "Frontiers in Plant Science, 2023, 14 : 1297314.",
         doi: "10.3389/fpls.2023.1297314",
       },
       {
         title: "The phenotypic and genetic effects of drought-induced stress on apical growth, ring width, wood density and biomass in white spruce seedlings",
-        authors: "A Soro, P Lenz, J-R Roussel, F Larochelle, J Bousquet, A Achim",
-        source: "New Forests, 2023, 54(5) : 789-811",
+        authors: "A Soro, P Lenz, JR Roussel, F Larochelle, J Bousquet, A Achim.",
+        source: "New Forests, 2023, 54(5) : 789-811.",
         doi: "10.1007/s11056-022-09939-5",
       },
       {
         title: "Effect of organic amendment on the growth of Artemisia annua in the North of Côte d'Ivoire",
-        authors: "S Konaré, KA Alui, S Silué, A Soro",
-        source: "Open Journal of Soil Science, 2023, 13(11) : 457-473",
+        authors: "S Konaré, KA Alui, S Silué, A Soro.",
+        source: "Open Journal of Soil Science, 2023, 13(11) : 457-473.",
         doi: "10.4236/ojss.2023.1311021",
       },
     ],
@@ -62,8 +62,8 @@ const articles = [
     items: [
       {
         title: "Genetic influence on components of wood density variation in white spruce",
-        authors: "A Soro, P Lenz, M Hassegawa, J-R Roussel, J Bousquet, A Achim",
-        source: "Forestry, 2022, 95(2) : 153-165",
+        authors: "A Soro, P Lenz, M Hassegawa, JR Roussel, J Bousquet, A Achim.",
+        source: "Forestry, 2022, 95(2) : 153-165.",
         doi: "10.1093/forestry/cpab044",
       },
     ],
@@ -79,7 +79,7 @@ const articles = [
 
     <div class="py-10 md:py-10 px-8">
       <section class="section">
-        <h1 class="section-title">Articles scientifiques</h1>
+        <h1 class="section-title">Articles de Journaux</h1>
         <div class="section-body">
           <template v-for="group in articles" :key="group.year">
             <div class="pill mt-6 first:mt-0">{{ group.year }}</div>
@@ -99,6 +99,15 @@ const articles = [
       <section class="section mt-12">
         <h1 class="section-title">Communications et colloques</h1>
         <div class="section-body">
+          <div class="pill mt-6 first:mt-0">2026</div>
+          <div class="mt-4">
+            <p class="italic">Congrès de l'ACFAS, Trois-Rivières</p>
+          </div>
+
+          <div class="pill mt-6 first:mt-0">2025</div>
+          <div class="mt-4">
+            <p class="italic">Congrès de l'Association canadienne de la génétique forestière (Forest Genetics 2025), Ottawa</p>
+          </div>
 
           <div class="pill mt-6 first:mt-0">2021</div>
           <div class="mt-4">
