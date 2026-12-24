@@ -2,7 +2,7 @@
 import HamburgerMenu from "@/components/navbar/HamburgerMenu.vue";
 
 let routes = [
-  { name: "A propos", path: "/" },
+  { name: "À propos", path: "/" },
   { name: "Publications", path: "/publications" },
   { name: "Enseignement", path: "/teaching" },
   { name: "CV", path: "/resume" },

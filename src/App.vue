@@ -6,7 +6,7 @@ import TheFooter from "@/components/common/TheFooter.vue";
 </script>
 
 <template>
-  <div class="md:mx-48 xl:mx-auto max-w-6xl">
+  <div class="mx-auto max-w-6xl">
     <div>
       <TheNavBar class="hidden md:flex bg-green-700 text-white" />
       <TheMobileNavBar class="md:hidden " />

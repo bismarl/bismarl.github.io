@@ -7,6 +7,10 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['"Source Sans 3"', 'sans-serif'],
+        display: ['"Space Grotesk"', 'sans-serif'],
+      },
       backgroundImage: {
         'header': "url('/src/assets/images/header.jpeg')",
         'publications': "url('/src/assets/images/publications.jpg')",
