@@ -50,7 +50,7 @@ const degrees = [
             <span class="font-bold">André Soro, PhD</span> est chercheur postdoctoral au 
             <span class="font-semibold">Département des sciences du bois et de la forêt</span> 
             et à l'<span class="font-semibold">Institut de biologie intégrative et des systèmes (IBIS)</span> 
-            de l'Université Laval (Québec, Canada). Sous la supervision de Jean Bousquet, PhD, et de Patrick Lenz, PhD, il mène des recherches sur une variété de sujets en sciences forestières, à l'interface de la génétique et de la génomique forestières, de la physiologie des arbres, de la science du bois et de la sylviculture. Ses travaux portent notamment sur la sélection génomique pour l'amélioration de la croissance et des caractères adaptatifs chez les épinettes (noire, blanche, et de Norvège), à laquelle il contribue entre autres dans le cadre de projets d'envergure comme <span class="font-bold">FastTRAC II</span> et <span class="font-bold">Spruce-Up</span>.
+            de l'Université Laval (Québec, Canada). Sous la direction de Jean Bousquet, PhD, et de Patrick Lenz, PhD, il mène des recherches sur une variété de sujets en sciences forestières, à l'interface de la génétique et de la génomique forestières, de la physiologie des arbres, de la science du bois et de la sylviculture. Ses travaux portent notamment sur la sélection génomique pour l'amélioration de la croissance et des caractères adaptatifs chez les épinettes (noire, blanche, et de Norvège), à laquelle il contribue entre autres dans le cadre de projets d'envergure comme <span class="font-bold">FastTRAC II</span> et <span class="font-bold">Spruce-Up</span>.
           </p>
 
           <p>
